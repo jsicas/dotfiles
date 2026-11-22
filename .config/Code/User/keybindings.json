@@ -16,33 +16,12 @@
         "command": "editor.action.commentLine",
         "when": "editorTextFocus && !editorReadonly"
     },
-    // Manim Keybindings
     {
-        "key": "ctrl+[BracketLeft] c",
-        "command": "manim-sideview.renderNewScene"
+        "key": "ctrl+0",
+        "command": "workbench.action.zoomReset"
     },
     {
-        "key": "ctrl+' c",
-        "command": "-manim-sideview.renderNewScene"
+        "key": "ctrl+shift+0",
+        "command": "workbench.action.focusSideBar"
     },
-    {
-        "key": "ctrl+[BracketLeft] r",
-        "command": "manim-sideview.run",
-        "when": "editorFocus"
-    },
-    {
-        "key": "ctrl+' r",
-        "command": "-manim-sideview.run",
-        "when": "editorFocus"
-    },
-    {
-        "key": "ctrl+[BracketLeft] x",
-        "command": "manim-sideview.stop",
-        "when": "editorFocus"
-    },
-    {
-        "key": "ctrl+' x",
-        "command": "-manim-sideview.stop",
-        "when": "editorFocus"
-    }
 ]

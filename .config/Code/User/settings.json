@@ -1,6 +1,7 @@
 {
     // General editor settings
     "editor.fontSize": 16,
+    "editor.fontFamily": "Cascadia Code NF",
     "editor.minimap.enabled": false,
     "explorer.confirmDelete": false,
     "explorer.confirmDragAndDrop": false,
