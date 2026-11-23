@@ -4,9 +4,13 @@
 -- Enable faster startup by caching compiled Lua modules
 vim.loader.enable()
 
--- ruler
+-- ruler and numbers
+vim.opt.ruler = true
 vim.opt.number = true
 vim.opt.relativenumber = true
+
+-- Minimal number of screen lines to keep above and below the cursor.
+vim.o.scrolloff = 6
 
 -- tab config
 vim.opt.tabstop = 4         -- largura do tab
@@ -25,7 +29,6 @@ vim.opt.splitbelow = true   -- help (K) aparece na parte inferior
 -- Sync clipboard between OS and Neovim.
 --  Schedule the setting after `UiEnter` because it can increase startup-time.
 --  Remove this option if you want your OS clipboard to remain independent.
---  See `:help 'clipboard'`
 vim.schedule(function() vim.o.clipboard = 'unnamedplus' end)
 
 
@@ -39,10 +42,11 @@ vim.g.mapleader = ' '
 vim.g.maplocalleader = ' '
 
 -- vim.keymap.set(modo, tecla, acao, opcoes)
-vim.keymap.set("n", "<Esc>", ":nohl<CR>", { desc = "clear search highlight" })
+--vim.keymap.set("n", "<Esc>", ":nohl<CR>", { desc = "clear search highlight" })
 
 -- save document
-vim.keymap.set( {"n", "i", "v"} , "<C-s>", "<cmd>w<CR>", { desc = "save document" })
-vim.keymap.set( {"n", "i", "v"} , "<C-s><C-s>", "<cmd>wq<CR>", { desc = "save document and quit" })
+vim.keymap.set( {'n', 'i', 'v'} , '<C-s>', '<cmd>w<CR>', { desc = 'save document' })
+vim.keymap.set( {'n', 'i', 'v'} , '<C-s><C-s>', '<cmd>wq<CR>', { desc = 'save document and quit' })
 
-
+vim.keymap.set('v', '<A-k>', ":m '<-2<CR>gv=gv", { desc = 'move lines up' })
+vim.keymap.set('v', '<A-j>', ":m '<+1<CR>gv=gv", { desc = 'move lines down' })
