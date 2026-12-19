@@ -1,7 +1,9 @@
 {
     // General editor settings
-    "editor.fontSize": 16,
+    "editor.fontSize": 16, // tamanho padrão da letra
+    "terminal.integrated.fontSize": 16, // tamanho da letra do terminal (Ctrl+j)
     "editor.fontFamily": "Cascadia Code NF",
+    "editor.wordWrap": "on",
     "editor.minimap.enabled": false,
     "explorer.confirmDelete": false,
     "explorer.confirmDragAndDrop": false,
@@ -9,10 +11,10 @@
     "window.zoomPerWindow": false,
     "chat.viewSessions.orientation": "stacked",
     // Appearance settings
-    "terminal.integrated.cursorStyle": "line",
-    "window.commandCenter": false,
+    "workbench.colorTheme": "Dark Modern", // tema padrão 
+    "terminal.integrated.cursorStyle": "line", // terminal cursor style
     "workbench.activityBar.location": "top",
-    "workbench.navigationControl.enabled": false,
+    "workbench.navigationControl.enabled": false, // hide the navigation control
     "terminal.integrated.cursorStyleInactive": "none",
     "window.menuBarVisibility": "toggle",
     // Settings for LaTeX Workshop extension
@@ -40,5 +42,5 @@
     "git.enableSmartCommit": true,
     "git.openRepositoryInParentFolders": "always",
     "git.confirmSync": false,
-    "workbench.startupEditor": "none",
+    "workbench.startupEditor": "none"
 }
