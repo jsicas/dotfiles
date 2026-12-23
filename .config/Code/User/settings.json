@@ -1,7 +1,11 @@
 {
-    // General editor settings
-    "editor.fontSize": 16, // tamanho padrão da letra
-    "terminal.integrated.fontSize": 16, // tamanho da letra do terminal (Ctrl+j)
+    // General editor settings ----------------------------
+    // tamanho padrão da letra
+    "editor.fontSize": 16,
+    // Terminal font size (Alt+j)
+    "terminal.integrated.fontSize": 16,
+    // terminal cursor style
+    "terminal.integrated.cursorStyle": "line",
     "editor.fontFamily": "Cascadia Code NF",
     "editor.wordWrap": "on",
     "editor.minimap.enabled": false,
@@ -10,14 +14,16 @@
     "editor.formatOnSave": true,
     "window.zoomPerWindow": false,
     "chat.viewSessions.orientation": "stacked",
-    // Appearance settings
-    "workbench.colorTheme": "Dark Modern", // tema padrão 
-    "terminal.integrated.cursorStyle": "line", // terminal cursor style
+    // Appearance settings --------------------------------
+    // tema padrão
+    "workbench.colorTheme": "Dark Modern",
     "workbench.activityBar.location": "top",
-    "workbench.navigationControl.enabled": false, // hide the navigation control
+    // hide the navigation control
+    "workbench.navigationControl.enabled": false,
     "terminal.integrated.cursorStyleInactive": "none",
     "window.menuBarVisibility": "toggle",
-    // Settings for LaTeX Workshop extension
+    "window.commandCenter": false,
+    // Settings for LaTeX Workshop extension --------------
     "[latex]": {
         "editor.wordWrap": "on"
     },
@@ -38,9 +44,15 @@
         "*.synctex.gz",
         "*.run.xml"
     ],
-    // Other custom settings
+    // Other custom settings ------------------------------
     "git.enableSmartCommit": true,
     "git.openRepositoryInParentFolders": "always",
     "git.confirmSync": false,
-    "workbench.startupEditor": "none"
+    "workbench.startupEditor": "none",
+    "github.copilot.enable": {
+        "*": false,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false
+    }
 }

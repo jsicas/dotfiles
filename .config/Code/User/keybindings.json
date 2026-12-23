@@ -20,8 +20,14 @@
         "key": "ctrl+0",
         "command": "workbench.action.zoomReset"
     },
+    // Alt+J focus on terminal. Press again and come back to Editor
     {
-        "key": "ctrl+shift+0",
-        "command": "workbench.action.focusSideBar"
+        "key": "alt+j",
+        "command": "workbench.action.terminal.focus"
     },
+    {
+        "key": "alt+j",
+        "command": "workbench.action.focusActiveEditorGroup",
+        "when": "terminalFocus"
+    }
 ]
